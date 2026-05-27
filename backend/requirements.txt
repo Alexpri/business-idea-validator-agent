@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sse-starlette
+anthropic>=0.40.0
+tavily-python
+python-dotenv
+
+# testing
+pytest
+pytest-asyncio
+httpx
